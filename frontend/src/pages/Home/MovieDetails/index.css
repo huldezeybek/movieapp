@@ -1,0 +1,45 @@
+.movieDetailContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: #fff;
+}
+
+.movieDetailContainer .title {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.movieDetailContainer .trailer {
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.movieDetailContainer .movieDetail {
+    display: flex;
+    gap: 20px;
+}
+
+.movieDetailContainer .movieDetail .poster {
+    height: 300px;
+}
+
+.movieDetailContainer .movieDetail .poster img {
+    height: 100%;
+    border-radius: 8px;
+}
+
+.movieDetailContainer .movieDetail .detail {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.movieDetailContainer .movieDetail .buttonContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-right: 0;
+    margin-left: auto;
+}

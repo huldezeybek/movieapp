@@ -1,0 +1,46 @@
+ .container {
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+ }
+
+ .button-container {
+   display: flex;
+   flex-direction: column;
+   gap: 15px;
+ }
+
+ .space-button {
+   display: flex;
+   flex-direction: column;
+   /* Butonları dikey hizala */
+   align-items: center;
+   gap: 15px;
+   /* Butonlar arasına boşluk bırak */
+   margin-top: 50px;
+   /* Üstten boşluk bırak */
+   width: 200px;
+   /* Buton genişliği */
+   height: 50px;
+   /* Buton yüksekliği */
+   font-size: 18px;
+   padding: 5px;
+   /* İç boşluk */
+
+   border-radius: 30px;
+   /* Kenarları yuvarlat */
+   align-items: center;
+   gap: 15px;
+   margin-top: 20px;
+   background-color: #190b21;
+   color: rgb(198, 177, 177);
+   cursor: pointer;
+   transition: 0.3s;
+ }
+
+ .space-button:hover {
+   background-color: #0c0412;
+   /* Üzerine gelince rengi değiştir */
+ }
